@@ -91,9 +91,3 @@ Skip `make collect` if you already have a compatible `data/orderbook.csv`. The c
 | `make` | Run the full offline workflow, including the two cross-asset tests, ablations and plots |
 
 Start with `results/ablation_study.csv` for the five-model comparison. For a closer look at individual predictions, open `results/predictions.csv`. The [plotting script](experiments/plot.py) draws the local ROC curve from those baseline predictions.
-
-## Source and implementation notes
-
-Adapted from [Rudra2122/Toxic-flow-Detector](https://github.com/Rudra2122/Toxic-flow-Detector). This version retains timestamps, records C++ output at higher precision, excludes snapshots with unknown trade direction and fixes the classification cutoff for the ablation study.
-
-The original figures and model are stored in `reference/`. Local runs write to `results/` and train a new model.
