@@ -1,8 +1,6 @@
-# Toxic flow detection
+# Adverse Selection detection
 
 Can the latest trade direction and order book predict a price move larger than half the spread over the next three snapshots?
-
-This study adapts [Rudra2122/Toxic-flow-Detector](https://github.com/Rudra2122/Toxic-flow-Detector/tree/79a73e064bb5cd260247b59499b9b19dda140d59). It covers classification only. The upstream tree contains no license file. Check permission before republishing the adapted source or reference artifacts.
 
 ## Run locally
 
