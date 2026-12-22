@@ -4,6 +4,8 @@ This project studies whether order book snapshots and recent trades can help ide
 
 The main question is how much information the best bid and ask add beyond the spread and aggregate order book imbalance. To investigate this, we compare five feature sets, starting with the spread alone and gradually adding depth, trade and price signals.
 
+For more details, please refer to [full paper](./paper.pdf).
+
 ## Data and labeling
 
 Each observation represents a depth update paired with the most recent trade received for that symbol. The model uses the trade direction already available at the time of the snapshot. Several snapshots may share the same trade.
