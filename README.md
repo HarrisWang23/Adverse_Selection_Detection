@@ -1,4 +1,4 @@
-# Adverse Selection Detection
+# Adverse Selection Detection in Limited Order Books
 
 This project studies whether order book snapshots and recent trades can help identify short-term adverse selection risk on Binance spot markets. We train an XGBoost classifier and test how well it generalizes to assets excluded from training.
 
