@@ -1,4 +1,4 @@
-# Toxic Flow Detection in Limit Order Books
+# Adverse Selection Detection in Limit Order Books
 
 Someone just bought at the ask. If you were the one selling, how worried should you be about the price moving up over the next few book updates?
 
