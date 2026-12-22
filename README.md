@@ -1,6 +1,6 @@
 # Adverse Selection Detection in Limit Order Books
 
-Someone just bought at the ask. If you were the one selling, how worried should you be about the price moving up over the next few book updates?
+Someone just bought at the ask. If you were the one selling, how worried should you be about the price moving up over the next few book updates?(That is a question about adverse selection)
 
 That's the question behind this project. It uses Binance spot data and XGBoost to flag snapshots where the next price move could wipe out more than half the spread. The interesting part is how much you can learn from just three features.
 
